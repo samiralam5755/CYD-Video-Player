@@ -6,10 +6,10 @@ Welcome to the ultimate Video Player and Conversion Studio ecosystem for the **C
 You can get the video player running on your CYD board in less than 2 minutes using our web tools.
 ### Option 1: Browser-Based Flashing (No Install)
 Flash the software directly onto your Cheap Yellow Display from your web browser using WebSerial:
-👉 **[Launch Web Flasher](https://quadever-launcher.onrender.com/flasher?app=1784397278763)**
+👉 **[Launch Web Flasher](https://quadever-launcher.vercel.app/flasher?app=1784397278763)**
 ### Option 2: Direct Binary Download
 Download the compiled firmware `.bin` file to write using Espressif's Flash Download Tool:
-👉 **[Download Firmware Binary (.bin)](https://quadever-launcher.onrender.com/apps/download/1784397278763)**
+👉 **[Download Firmware Binary (.bin)](https://quadever-launcher.vercel.app/apps/download/1784397278763)**
 > [!WARNING]  
 > **Touch Calibration Required Post-Flashing:**  
 > Upon flashing the binary for the first time, immediately navigate to **Settings > Touch Cal** to calibrate your touch screen. Follow the crosshair prompts. This guarantees accurate gestures and button triggers.
