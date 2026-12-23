@@ -1,5 +1,5 @@
 # CYD Video Player & Conversion Studio 🎬
-Welcome to the ultimate Video Player and Conversion Studio ecosystem for the **Cheap Yellow Display (CYD)** (ESP32-2432S028R). This project offers a high-performance, lag-free MJPEG video player with synchronized I2S MP3 audio playback, touch controls, volume/brightness gestures, and seek support.
+Welcome to the ultimate Video Player and Conversion Studio ecosystem for the **Cheap Yellow Display (CYD)** (ESP32-2432S028R). This project offers a high-performance, lag-free MJPEG video player with synchronized I2S MP3 audio playback, touch controls, volume/brightness gestures, and seek support. Update--> ⚠✔Now you can Use CYD Internal Dac FOr Audio Output✔⚠
 
 ---
 ## ⚡ Quick Start & Installation
@@ -48,6 +48,8 @@ The studio is a fully standalone Windows application that **works 100% offline**
 * **Audio DAC**: PCM5102A (I2S configuration: BCK -> GPIO 4, LRCK -> GPIO 22, DIN -> GPIO 27)
 * Note: Make sure to short the GND bridge pads on the PCM5102A board (SCK, FLT, DMP, FMT, BYP) to configure it for internal system clock operations.*
 * Check out the [PCM5102A with CYD](https://github.com/hexeguitar/ESP32_TFT_PIO/blob/main/Pics/CYD28_PCM5102A.jpg) for more information.
+* ⚠✔Now you can Use CYD Internal Dac FOr Audio Output✔⚠
+
 
 ---
 ## 💬 Help & Support
